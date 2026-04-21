@@ -1,0 +1,13 @@
+{
+  "name": "eurusd-continuation-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Background-running EUR/USD continuation scanner using H1 bias, M15 pullback, and M5 sweep trigger.",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "luxon": "^3.5.0"
+  }
+}
